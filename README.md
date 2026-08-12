@@ -1,21 +1,39 @@
-# BST & AVL Tree Visualizer
+<div align="center">
 
-An interactive Java Swing desktop app that draws a **Binary Search Tree** and an
-**AVL Tree** side by side, lets you insert / delete / search values with live
-animation, and — the star feature — lets you **click any node in the AVL tree
-and manually trigger the exact rotation needed to fix it**, watching the
-rebalance happen in real time. A built-in console narrates every comparison,
-rotation, and decision the algorithm makes as it makes it.
+<br/>
+
+<h1>BST & AVL Tree Visualizer</h1>
+
+<p><strong>Two classic trees, one live GUI</strong><br/>
+Insert, delete, and search on a plain Binary Search Tree and a self-balancing
+AVL Tree side by side — click any AVL node and fix its rotation by hand while
+a built-in console narrates every step, live.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/language-Java-orange?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/GUI-Java%20Swing-blue?style=flat-square" alt="Java Swing"/>
+  <img src="https://img.shields.io/badge/data%20structures-BST%20%7C%20AVL-6f42c1?style=flat-square" alt="Data Structures"/>
+  <img src="https://img.shields.io/badge/dependencies-none-brightgreen?style=flat-square" alt="No dependencies"/>
+  <img src="https://img.shields.io/badge/license-MIT-orange?style=flat-square" alt="License"/>
+</p>
+
+<br/>
+
+</div>
+
+---
 
 ```
 ┌─────────────────────────────┬───────────────────────┐
-│                             │ Console               │
-│        (tree canvas)        │ [12:03:41] Insert 7…  │
-│                             │ [12:03:41]   7<10→L   │
-│                             │ [12:03:41]   node made│
+│                              │  Console               │
+│        (tree canvas)        │  [12:03:41] Insert 7…  │
+│                              │  [12:03:41]   7<10→L   │
+│                              │  [12:03:41]   node made│
 └─────────────────────────────┴───────────────────────┘
 [ Value: __ ] Insert Delete Search  Random  Clear  Speed:▾
 ```
+
+---
 
 ## Table of contents
 
@@ -51,35 +69,35 @@ algorithm's reasoning instead of just seeing the end result.
 ## Features
 
 - **Two tabs, one app** — Binary Search Tree and AVL Tree, built on the
-  same reusable canvas so they're easy to compare.
+    same reusable canvas so they're easy to compare.
 - **Click-to-select nodes** — click any node in the AVL tree to select it
-  (amber ring). Nodes that break the AVL invariant (`|balance factor| > 1`)
-  are automatically outlined in red so they're easy to spot.
+    (amber ring). Nodes that break the AVL invariant (`|balance factor| > 1`)
+    are automatically outlined in red so they're easy to spot.
 - **Manual "Fix selected node → AVL" button** — insert values with
-  auto-balancing turned *off*, let the tree get lopsided on purpose, pick the
-  offending node yourself, and press Fix. The tree performs exactly the
-  rotation(s) needed at that node (LL, RR, LR, or RL) and nothing else, live.
+    auto-balancing turned *off*, let the tree get lopsided on purpose, pick the
+    offending node yourself, and press Fix. The tree performs exactly the
+    rotation(s) needed at that node (LL, RR, LR, or RL) and nothing else, live.
 - **"Balance whole tree" button** — a bottom-up sweep that fixes every
-  unbalanced node in one click, for when you just want a clean tree.
+    unbalanced node in one click, for when you just want a clean tree.
 - **Optional auto-balance mode** — flip a checkbox to make the AVL tree
-  behave like a textbook AVL implementation instead (rebalances after every
-  insert/delete automatically), so you can compare both teaching modes.
+    behave like a textbook AVL implementation instead (rebalances after every
+    insert/delete automatically), so you can compare both teaching modes.
 - **Live console** — every operation (insert, delete, search, rotate,
-  rebuild) is narrated step by step with a timestamp, exactly like a verbose
-  CLI tool, but inside the GUI.
+    rebuild) is narrated step by step with a timestamp, exactly like a verbose
+    CLI tool, but inside the GUI.
 - **Adjustable animation speed** — Slow / Normal / Fast / Instant, so you
-  can slow down to study a tricky rebalance or speed through a stress test.
+    can slow down to study a tricky rebalance or speed through a stress test.
 - **Live stats** — size, height, and balance/validity status update after
-  every operation.
+    every operation.
 - **Traversals & queries** — in-order / pre-order / post-order printouts,
-  find-min, find-max, and a "rebuild balanced" one-shot reconstruction for
-  the plain BST.
+    find-min, find-max, and a "rebuild balanced" one-shot reconstruction for
+    the plain BST.
 - **Random fill** — drop 8 random values in one click to quickly build an
-  interesting (often unbalanced) tree to experiment on.
+    interesting (often unbalanced) tree to experiment on.
 - **Clean separation of concerns** — the tree logic (`binarysearchtree`,
-  `avltree`) has zero dependency on Swing. The GUI (`gui`) only ever talks to
-  the trees through a small `OperationLogger` callback interface. You can
-  reuse the tree classes headlessly (e.g. in unit tests) with no GUI at all.
+    `avltree`) has zero dependency on Swing. The GUI (`gui`) only ever talks to
+    the trees through a small `OperationLogger` callback interface. You can
+    reuse the tree classes headlessly (e.g. in unit tests) with no GUI at all.
 
 ## The story of two trees
 
@@ -134,10 +152,10 @@ When you click a node and press **Fix selected node → AVL**, the app:
 ```
 Left-Left case                Right-Right case
       z                             z
-     /                               \
-    y            rotate right         y
-   /            ───────────►           \
-  x                                     x
+     /                                \
+    y            rotate right          y
+   /            ───────────►            \
+  x                                      x
 
       y                             y
      / \                           / \
