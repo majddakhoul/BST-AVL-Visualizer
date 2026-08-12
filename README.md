@@ -9,10 +9,10 @@ rotation, and decision the algorithm makes as it makes it.
 
 ```
 ┌─────────────────────────────┬───────────────────────┐
-│                              │  Console               │
-│        (tree canvas)        │  [12:03:41] Insert 7…  │
-│                              │  [12:03:41]   7<10→L   │
-│                              │  [12:03:41]   node made│
+│                             │ Console               │
+│        (tree canvas)        │ [12:03:41] Insert 7…  │
+│                             │ [12:03:41]   7<10→L   │
+│                             │ [12:03:41]   node made│
 └─────────────────────────────┴───────────────────────┘
 [ Value: __ ] Insert Delete Search  Random  Clear  Speed:▾
 ```
@@ -50,33 +50,33 @@ algorithm's reasoning instead of just seeing the end result.
 
 ## Features
 
-- 🌳 **Two tabs, one app** — Binary Search Tree and AVL Tree, built on the
+- **Two tabs, one app** — Binary Search Tree and AVL Tree, built on the
   same reusable canvas so they're easy to compare.
-- 🖱️ **Click-to-select nodes** — click any node in the AVL tree to select it
+- **Click-to-select nodes** — click any node in the AVL tree to select it
   (amber ring). Nodes that break the AVL invariant (`|balance factor| > 1`)
   are automatically outlined in red so they're easy to spot.
-- 🛠️ **Manual "Fix selected node → AVL" button** — insert values with
+- **Manual "Fix selected node → AVL" button** — insert values with
   auto-balancing turned *off*, let the tree get lopsided on purpose, pick the
   offending node yourself, and press Fix. The tree performs exactly the
   rotation(s) needed at that node (LL, RR, LR, or RL) and nothing else, live.
-- ⚡ **"Balance whole tree" button** — a bottom-up sweep that fixes every
+- **"Balance whole tree" button** — a bottom-up sweep that fixes every
   unbalanced node in one click, for when you just want a clean tree.
-- 🔁 **Optional auto-balance mode** — flip a checkbox to make the AVL tree
+- **Optional auto-balance mode** — flip a checkbox to make the AVL tree
   behave like a textbook AVL implementation instead (rebalances after every
   insert/delete automatically), so you can compare both teaching modes.
-- 🖥️ **Live console** — every operation (insert, delete, search, rotate,
+- **Live console** — every operation (insert, delete, search, rotate,
   rebuild) is narrated step by step with a timestamp, exactly like a verbose
   CLI tool, but inside the GUI.
-- 🎚️ **Adjustable animation speed** — Slow / Normal / Fast / Instant, so you
+- **Adjustable animation speed** — Slow / Normal / Fast / Instant, so you
   can slow down to study a tricky rebalance or speed through a stress test.
-- 📊 **Live stats** — size, height, and balance/validity status update after
+- **Live stats** — size, height, and balance/validity status update after
   every operation.
-- 🔍 **Traversals & queries** — in-order / pre-order / post-order printouts,
+- **Traversals & queries** — in-order / pre-order / post-order printouts,
   find-min, find-max, and a "rebuild balanced" one-shot reconstruction for
   the plain BST.
-- 🎲 **Random fill** — drop 8 random values in one click to quickly build an
+- **Random fill** — drop 8 random values in one click to quickly build an
   interesting (often unbalanced) tree to experiment on.
-- 🧩 **Clean separation of concerns** — the tree logic (`binarysearchtree`,
+- **Clean separation of concerns** — the tree logic (`binarysearchtree`,
   `avltree`) has zero dependency on Swing. The GUI (`gui`) only ever talks to
   the trees through a small `OperationLogger` callback interface. You can
   reuse the tree classes headlessly (e.g. in unit tests) with no GUI at all.
@@ -134,9 +134,9 @@ When you click a node and press **Fix selected node → AVL**, the app:
 ```
 Left-Left case                Right-Right case
       z                             z
-     /                                \
-    y            rotate right          y
-   /            ───────────►          \
+     /                               \
+    y            rotate right         y
+   /            ───────────►           \
   x                                     x
 
       y                             y
