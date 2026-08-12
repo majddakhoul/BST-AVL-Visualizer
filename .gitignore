@@ -1,0 +1,21 @@
+# Compiled classes
+bin/
+out/
+build/
+dist/
+*.class
+
+# NetBeans / Eclipse / IntelliJ project cruft
+nbproject/
+.nb-gradle/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+sources.txt
