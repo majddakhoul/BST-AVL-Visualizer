@@ -25,10 +25,10 @@ a built-in console narrates every step, live.</p>
 
 ```
 ┌─────────────────────────────┬───────────────────────┐
-│                              │  Console               │
-│        (tree canvas)        │  [12:03:41] Insert 7…  │
-│                              │  [12:03:41]   7<10→L   │
-│                              │  [12:03:41]   node made│
+│                             │ Console               │
+│        (tree canvas)        │ [12:03:41] Insert 7…  │
+│                             │ [12:03:41]   7<10→L   │
+│                             │ [12:03:41]   node made│
 └─────────────────────────────┴───────────────────────┘
 [ Value: __ ] Insert Delete Search  Random  Clear  Speed:▾
 ```
