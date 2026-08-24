@@ -17,6 +17,8 @@ a built-in console narrates every step, live.</p>
   <img src="https://img.shields.io/badge/license-MIT-orange?style=flat-square" alt="License"/>
 </p>
 
+<p><a href="README.ar.md">العربية</a></p>
+
 <br/>
 
 </div>
@@ -46,6 +48,7 @@ a built-in console narrates every step, live.</p>
 - [Using the app](#using-the-app)
 - [The algorithms, briefly](#the-algorithms-briefly)
 - [Learn more](#learn-more)
+- [Documentation](#documentation)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -236,6 +239,8 @@ suite or a command-line tool with no changes.
 
 ## Using the app
 
+Every screen below is captured with real screenshots in [`docs/UI_GUIDE.md`](docs/UI_GUIDE.md) — this section is a quick summary; that guide walks through both tabs, a full insert/search/delete/traversal sequence, and the manual AVL-fixing workflow one step at a time.
+
 ### Binary Search Tree tab
 
 1. Type a number in the **Value** field and click **Insert** — watch the
@@ -303,6 +308,11 @@ suite or a command-line tool with no changes.
 - Adelson-Velsky, G.; Landis, E. (1962). *"An algorithm for the organization
   of information"*. Proceedings of the USSR Academy of Sciences — the
   original AVL tree paper.
+
+## Documentation
+
+- [`docs/UI_GUIDE.md`](docs/UI_GUIDE.md) — every screen, with real screenshots.
+- [`README.ar.md`](README.ar.md) — this document, in Arabic.
 
 ## Contributing
 
